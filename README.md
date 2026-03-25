@@ -64,7 +64,7 @@ A co-occurrence graph was constructed by connecting topics that appear together 
 * **Betweenness** - topics acting as semantic bridges between different areas
 * **Eigenvector** - most structurally influential topics
 
-![network](images/network.png)
+PUT IMAGE HERE
 
 ## Key Findings
 
