@@ -60,9 +60,9 @@ This approach avoids the need for labelled training data while remaining semanti
 
 A co-occurrence graph was constructed by connecting topics that appear together in the same user's memorised data. Edge weight represents the number of users sharing both topics. Three centrality metrics were computed:
 
-* **Degree** — most widespread topics, co-occurring with the greatest number of others
-* **Betweenness** — topics acting as semantic bridges between different areas
-* **Eigenvector** — most structurally influential topics
+* **Degree** - most widespread topics, co-occurring with the greatest number of others
+* **Betweenness** - topics acting as semantic bridges between different areas
+* **Eigenvector** - most structurally influential topics
 
 ![network](images/network.png)
 
@@ -83,7 +83,7 @@ A co-occurrence graph was constructed by connecting topics that appear together 
 
 * Three topics emerged as simultaneously widespread, central, and structurally influential: **technological preferences**, **education**, and **companion**
 * Personal interests, daily life, and languages orbit closely around this core
-* Some topics — job specifics, goals, sport — form niche clusters with limited cross-user co-occurrence
+* Some topics - job specifics, goals, sport - form niche clusters with limited cross-user co-occurrence
 
 **GDPR relevance**
 
