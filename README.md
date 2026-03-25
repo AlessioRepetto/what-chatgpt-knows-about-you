@@ -1,6 +1,6 @@
 # What ChatGPT Knows About You
 
-!\[header](images/banner\_ai.jpg)
+![header](images/banner_ai.jpg)
 
 ## Overview
 
@@ -48,7 +48,7 @@ Each memorised item was encoded using `sentence-transformers/paraphrase-multilin
 
 Cluster labels were assigned manually after visual inspection of WordCloud plots for each group.
 
-!\[clusters](images/wordclouds.png)
+![clusters](images/wordclouds.png)
 
 ### GDPR Classification via Seed Embeddings
 
@@ -64,7 +64,7 @@ A co-occurrence graph was constructed by connecting topics that appear together 
 * **Betweenness** — topics acting as semantic bridges between different areas
 * **Eigenvector** — most structurally influential topics
 
-!\[network](images/network.png)
+![network](images/network.png)
 
 ## Key Findings
 
